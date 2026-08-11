@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GRITTY — Flood City</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="ui">
+      <div id="title-screen">
+        <div class="title-inner">
+          <p class="eyebrow">SECTOR 9 · FLOOD PROTOCOL</p>
+          <h1>GRITTY</h1>
+          <p class="tagline">
+            Survive the alleys. Hide when the surge hits.<br />
+            Water every ~30s — cover or get dragged back.
+          </p>
+          <button id="start-btn" type="button">ENTER CITY</button>
+          <p class="controls-hint">
+            WASD move · Mouse look · Shift sprint · Space jump · Esc release
+          </p>
+        </div>
+      </div>
+
+      <div id="hud" class="hidden">
+        <div id="crosshair"></div>
+        <div id="flood-meter">
+          <span class="label">NEXT SURGE</span>
+          <div class="bar"><div id="flood-fill"></div></div>
+          <span id="flood-timer">30.0s</span>
+        </div>
+        <div id="status">
+          <span id="cover-status">EXPOSED</span>
+          <span id="distance">0m</span>
+        </div>
+        <div id="warning" class="hidden">FLOOD INCOMING — FIND COVER</div>
+        <div id="push-flash" class="hidden">SWEPT BACK</div>
+      </div>
+    </div>
+    <canvas id="c"></canvas>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
